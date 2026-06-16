@@ -2,5 +2,23 @@ spring:
   application:
     name: products
 
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/shoplith_products
+    username: postgres
+    password: Souvikp683@
+    driver-class-name: org.postgresql.Driver
+
+  output:
+    ansi:
+      enabled: ALWAYS
+
+  devtools:
+    restart:
+      enabled: true
+
 server:
   port: 8002
